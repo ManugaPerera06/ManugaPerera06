@@ -7,7 +7,7 @@ I'm a Software Engineering undergraduate passionate to building clean, accessibl
 ### 🚀 About Me
 
 - 🎓 Currently pursuing a degree in **Software Engineering**.
-- 🧠 Interested in Full-Stack Development and Machine Learning applications.
+- 🧠 Interested in Full-Stack Development, DevOps and Machine Learning applications.
 - 👯 Looking to collaborate on open-source projects or group software initiatives.
 - 📬 How to reach me:
   [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:manuga.006@gmail.com) 
